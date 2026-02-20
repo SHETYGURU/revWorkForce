@@ -2,19 +2,7 @@
 
 **RevWorkForce** is an enterprise-grade, console-based Human Resource Management System (HRMS) engineered to streamline organizational workforce management. Built on a robust Java architecture with Oracle Database integration, it delivers a secure, scalable, and feature-rich platform for managing the complete employee lifecycle.
 
----
 
-## 📋 Table of Contents
-1.  [System Architecture](#-system-architecture)
-2.  [Key Features & Modules](#-key-features--modules)
-3.  [Technology Stack](#-technology-stack)
-4.  [Database Schema & Design](#-database-schema--design)
-5.  [Application Flow & Navigation](#-application-flow--navigation)
-6.  [Security & Compliance](#-security--compliance)
-7.  [Setup & Installation Guide](#-setup--installation-guide)
-8.  [Testing & Quality Assurance](#-testing--quality-assurance)
-
----
 
 ## 🏗 System Architecture
 
